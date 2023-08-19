@@ -10,13 +10,15 @@ npm install ru-codes
 
 ```js
 const {
-  isSNILS,
-  isINN10,
-  isINN12,
-  isOGRN13,
-  isOGRN15,
-  isKPP,
-}
+    isSNILS,
+    isINN10,
+    isINN12,
+    isOGRN13,
+    isOGRN15,
+    isKPP,
+//  scalarProduct,
+//  digit,
+} = require ('ru-codes')
 
 try {
   isSNILS (s)
