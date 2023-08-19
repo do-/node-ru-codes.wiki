@@ -14,12 +14,12 @@ npm install ru-codes
 
 ```js
 const {
-    isSNILS,
     isINN10,
     isINN12,
+    isKPP,
     isOGRN13,
     isOGRN15,
-    isKPP,
+    isSNILS,
 //  scalarProduct,
 //  digit,
 } = require ('ru-codes')
@@ -46,3 +46,15 @@ catch (err) {
   }
 }
 ```
+# API
+## Основные функции
+### isINN10
+### isINN12
+### isKPP
+### isOGRN13
+### isOGRN15
+### isSNILS
+
+## Вспомогательные функции
+### digit
+### scalarProduct
