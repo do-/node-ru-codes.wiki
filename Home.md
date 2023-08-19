@@ -3,7 +3,32 @@
 # Установка
 
 ```
- npm install ru-codes
+npm install ru-codes
 ```
 
 # Использование
+
+```
+const {
+  isSNILS,
+  isINN10,
+  isINN12,
+  isOGRN13,
+  isOGRN15,
+  isKPP,
+}
+
+try {
+  isSNILS (s)
+}
+catch (err) {
+  switch (err.code) {
+    case 'type':
+    case 'length':
+    case 'char':
+    case 'checksum': 
+    default:
+      throw err
+  }
+}
+```
