@@ -26,9 +26,17 @@ try {
 catch (err) {
   switch (err.code) {
     case 'type':
+      // err.type -- это typeof аргумента, оказавшийся не string
     case 'length':
+      // err.tobe -- требуемая длина строки
+      // err.asis -- реальная длина строки
     case 'char':
+      // err.value -- символ не попавший в интервал '0'..'9'
+      // err.pos -- позиция этого символа (от 0)
     case 'checksum': 
+      // err.tobe -- контрольная сумма, вычисленная по основной части строки
+      // err.asis -- значение контрольной суммы, прочитанное непосредственно из строки
+      // err.phase -- для isINN12: номер контрольной суммы (1 или 2) 
     default:
       throw err
   }
