@@ -8,7 +8,7 @@ npm install ru-codes
 
 # Использование
 
-```
+```js
 const {
   isSNILS,
   isINN10,
