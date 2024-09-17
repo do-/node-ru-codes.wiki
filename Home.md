@@ -26,8 +26,6 @@ const {
     randomOGRN13,
     randomOGRN15,
     randomSNILS,
-//  scalarProduct,
-//  digit,
 } = require ('ru-codes')
 
 try {
