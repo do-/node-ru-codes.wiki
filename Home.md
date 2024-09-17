@@ -55,6 +55,7 @@ catch (err) {
 }
 
 const testINN10 = randomINN10 ()
+const testINN12 = randomINN12 ()
 const testKPP = randomKPP ()
 const testOGRN13 = randomOGRN13 ()
 const testOGRN15 = randomOGRN15 ()
