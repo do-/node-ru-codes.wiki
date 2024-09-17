@@ -20,6 +20,7 @@ const {
     isOGRN13,
     isOGRN15,
     isSNILS,
+    randomSNILS,
 //  scalarProduct,
 //  digit,
 } = require ('ru-codes')
@@ -47,6 +48,8 @@ catch (err) {
       throw err
   }
 }
+
+const testSNILS = randomSNILS (/*{format: true}*/)
 ```
 # API
 ## Функции проверки
