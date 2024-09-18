@@ -1,4 +1,4 @@
-`SNILS` — класс-наследник [ScalarProduct](https://github.com/do-/node-ru-codes/wiki/ScalarProduct) с фиксированным набором коэффициентов и методами, переопределёнными для поддержки формата.
+[`SNILS`](https://github.com/do-/node-ru-codes/blob/main/lib/SNILS.js) — класс-наследник [ScalarProduct](https://github.com/do-/node-ru-codes/wiki/ScalarProduct) с фиксированным набором коэффициентов и методами, переопределёнными для поддержки формата.
 
 # Конструктор
 
