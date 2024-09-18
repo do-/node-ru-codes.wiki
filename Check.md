@@ -35,7 +35,7 @@
 ## `raise (message, options)`
 Выдаёт ошибку с сообщением `message`, дополненную полями из `options`.
 
-## mustBeEqual (asis, tobe, code)
+## `mustBeEqual (asis, tobe, code)`
 Если `asis` отличается от `tobe`, выдаёт ошибку "Invalid ${code}" с дополнительными полями `{asis, tobe, code}`.
 
 ## `verify (str)`
