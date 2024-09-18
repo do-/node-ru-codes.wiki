@@ -32,8 +32,23 @@
 ## `checkSum (str, checkAllDigits)`
 Устанавливает `this.sum=0`, вызывает `process (str, checkAllDigits)`, после чего выдаёт остаток от деления на `modulus+1` и на `modulus` в виде строки, дополненной слева нулями до необходимой длины.
 
+## `raise (message, options)`
+Выдаёт ошибку с сообщением `message`, дополненную полями из `options`.
+
+## mustBeEqual (asis, tobe, code)
+Если `asis` отличается от `tobe`, выдаёт ошибку "Invalid ${code}" с дополнительными полями `{asis, tobe, code}`.
+
 ## `verify (str)`
 Проверяет:
 * строка ли на входе  
 * требуемая ли у неё длина
 * совпадают ли её последние `checkSumLength` символов к контрольной суммой.
+
+## `randomValue ()`
+Генерирует строку длины `valueLength` из случайных цифр.
+
+## `appendCheckSum (str)`
+Если `str` — строка цифр длины `valueLength`, то возвращает её с добавленной на конце контрольной суммой.
+
+## `random ()`
+Генерирует случайный код, проходящий проверку контрольной суммы (композиция `appendCheckSum (randomValue ())`).
