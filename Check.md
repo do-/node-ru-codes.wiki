@@ -26,7 +26,12 @@
 Этот метод вызывается по ходу `process` (см. ниже) для цифры `digit`, обнаруженной по индексу `pos`. В базовой реализации не делает ничего.
 
 ## `process (str, checkAllDigits)`
-Проходит в цикле первые либо `totalLength` (`checkAllDigits == true`), либо `valueLength` (`!checkAllDigits`) символов строки, для каждого из них проверяет, является ли он цифрой и вызывает метод `processDigit (pos, digit)`.
+Проходит в цикле первые либо `totalLength` (`checkAllDigits == true`), либо `valueLength` (`!checkAllDigits`) символов строки, для каждого из них проверяет, является ли он цифрой и для первых `valueLength` вызывает метод `processDigit (pos, digit)`.
+
+Режим `checkAllDigits == true` применяется для проверки кодов, `checkAllDigits == false` — для генерации (когда проверять формат постфикса не имеет смысла).
 
 ## `checkSum (str, checkAllDigits)`
 Устанавливает `this.sum=0`, вызывает `process (str, checkAllDigits)`, после чего выдаёт остаток от деления на на 11 и 10 (для `checkSumLength == 1`) или на 101 и 100 в виде строки, дополненной слева нулями до необходимой длины.
+
+## `verify (str)`
+Вычисляет контрольную сумму и проверяет, совпала ли она к концом строки.
