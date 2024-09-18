@@ -23,32 +23,38 @@
 |`modulus`|для `checkSumLength >=1 ` — 10 в степени `checkSumLength`|
 
 # Методы
-## `processDigit (pos, digit)`
-Этот метод вызывается по ходу `process` (см. ниже) для цифры `digit`, обнаруженной по индексу `pos`. В базовой реализации не делает ничего.
+## Вычисление контрольной суммы
+### `checkSum (str, checkAllDigits)`
+Устанавливает `this.sum=0`, вызывает `process (str)`, после чего выдаёт остаток от деления на `modulus+1` и на `modulus` в виде строки, дополненной слева нулями до необходимой длины.
 
-## `process (str)`
+### `process (str)`
 Проходит в цикле первые `valueLength` символов строки, для каждого из них проверяет, является ли он цифрой и вызывает метод `processDigit (pos, digit)`.
 
-## `checkSum (str, checkAllDigits)`
-Устанавливает `this.sum=0`, вызывает `process (str, checkAllDigits)`, после чего выдаёт остаток от деления на `modulus+1` и на `modulus` в виде строки, дополненной слева нулями до необходимой длины.
+### `processDigit (pos, digit)`
+Этот метод вызывается по ходу `process` (см. ниже) для цифры `digit`, обнаруженной по индексу `pos`. В базовой реализации не делает ничего.
 
-## `raise (message, options)`
-Выдаёт ошибку с сообщением `message`, дополненную полями из `options`.
-
-## `mustBeEqual (asis, tobe, code)`
+## Проверки и оформление ошибок
+### `mustBeEqual (asis, tobe, code)`
 Если `asis` отличается от `tobe`, выдаёт ошибку "Invalid ${code}" с дополнительными полями `{asis, tobe, code}`.
 
-## `verify (str)`
+### `raise (message, options)`
+Выдаёт ошибку с сообщением `message`, дополненную полями из `options`.
+
+### `verify (str)`
 Проверяет:
 * строка ли на входе  
 * требуемая ли у неё длина
 * совпадают ли её последние `checkSumLength` символов к контрольной суммой.
 
-## `randomValue ()`
-Генерирует строку длины `valueLength` из случайных цифр.
+## Генерация случайных кодов
 
-## `appendCheckSum (str)`
+### `appendCheckSum (str)`
 Если `str` — строка цифр длины `valueLength`, то возвращает её с добавленной на конце контрольной суммой.
 
-## `random ()`
+### `random ()`
 Генерирует случайный код, проходящий проверку контрольной суммы (композиция `appendCheckSum (randomValue ())`).
+
+### `randomValue ()`
+Генерирует строку длины `valueLength` из случайных цифр.
+
+
