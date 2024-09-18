@@ -20,3 +20,11 @@
 |`totalLength`|Общее количество цифр в коде|
 |`checkSumLength`|Количество цифр в контрольной сумме|
 |`valueLength`|Количество цифр в коде за вычетом контрольной суммы|
+
+# Методы
+## `processDigit (pos, digit)`
+Этот метод вызывается по ходу `process` (см. ниже) для цифры `digit`, обнаруженной по индексу `pos`. В базовой реализации не делает ничего.
+
+## `process (str, checkAllDigits)`
+Проходит в цикле первые либо `totalLength` (`checkAllDigits == true`), либо `valueLength` (`!checkAllDigits`) символов строки, для каждого из них проверяет, является ли он цифрой и вызывает метод `processDigit (pos, digit)`.
+
