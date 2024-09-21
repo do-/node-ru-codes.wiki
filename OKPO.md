@@ -1,4 +1,4 @@
-[`OKPO`](https://github.com/do-/node-ru-codes/blob/main/lib/OKPO.js) — класс-наследник [ScalarProduct](https://github.com/do-/node-ru-codes/wiki/ScalarProduct) с фиксированным набором коэффициентов и методами, переопределёнными для поддержки формата.
+[`OKPO`](https://github.com/do-/node-ru-codes/blob/main/lib/OKPO.js) — класс-наследник [ScalarProduct](https://github.com/do-/node-ru-codes/wiki/ScalarProduct) с фиксированным набором коэффициентов некоторыми переопределёнными методами.
 
 # Конструктор
 
@@ -7,6 +7,10 @@
 ```
 
 # Методы
+
+### `adjustSum (str)`
+Рассчитывает `this.sum` с резервным набором коэффициентов: 3, 4, 5... вместо основного 1, 2, 3...
+
 ### `verify (str)`
 Поскольку коды ОКПО принято печатать без лидирующих нулей, дополняет `str` нуля ми до `totalLength`, после чего вызывает унаследованный метод.
 
