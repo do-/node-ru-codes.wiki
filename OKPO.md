@@ -5,6 +5,16 @@
 ```js
  const c = new OKPO (valueLength)
 ```
+## Поля
+|Имя|Описание|
+|-|-|
+|`coefficients`|Массив коэффициентов|
+|`valueLength` | Длина массива коэффициентов |
+|`checkSumLength` | Количество цифр в контрольной сумме (1)|
+|`totalLength` | Общее количество цифр в коде (`valueLength + 1`)|
+|`modulus1`|`11`|
+|`modulus2`|`10`|
+|`scalarProduct2` | Резервный [ScalarProduct](https://github.com/do-/node-ru-codes/wiki/ScalarProduct) на случай `this.sum % 11 === 10` |
 
 # Методы
 
