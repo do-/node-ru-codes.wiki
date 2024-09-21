@@ -1,4 +1,4 @@
-[`OKPO`](https://github.com/do-/node-ru-codes/blob/main/lib/OKPO.js) — класс-наследник [ScalarProduct](https://github.com/do-/node-ru-codes/wiki/ScalarProduct) с фиксированным набором коэффициентов некоторыми переопределёнными методами.
+[`OKPO`](https://github.com/do-/node-ru-codes/blob/main/lib/OKPO.js) — класс-наследник [ScalarProduct](https://github.com/do-/node-ru-codes/wiki/ScalarProduct) с фиксированным набором коэффициентов и некоторыми переопределёнными методами.
 
 # Конструктор
 
