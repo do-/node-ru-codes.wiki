@@ -1,0 +1,1 @@
+[`CadNum`](https://github.com/do-/node-ru-codes/blob/main/lib/CadNum.js) — класс для работы с [кадастровыми номерами ](https://ru.wikipedia.org/w/index.php?title=Кадастровый_номер&oldid=124734476#Россия) объектов недвижимости РФ.
