@@ -5,7 +5,6 @@
 ```
 npm install ru-codes
 ```
-
 # Использование
 
 ```js
