@@ -30,7 +30,7 @@ catch (err) {
 ## Генерация случайного корректного кода
 ```js
 const {randomBankCard} = require ('ru-codes')
-const testINN12 = randomBankCard ({
+const testCardNumber = randomBankCard ({
 // pre: ['2200', '2201', '2202', '2203', '2204'], // МИР
 // format: true,                                  // с пробелами
 }) 
