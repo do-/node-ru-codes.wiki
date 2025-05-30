@@ -8,10 +8,10 @@ npm install ru-codes
 
 ```js
 const {
-  isntCadNum,  // isnt — проверка для if
+  isntCadNum,  // isnt — проверка для if (быстрая)
   isSNILS,     // is   — проверка для try
   randomINN12, // генератор случайных значений
-               // ...см. полный список ниже
+  // ,...         см. полный список ниже
 } = require ('ru-codes')
 
 // проверка через if
