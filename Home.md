@@ -11,8 +11,6 @@ npm install ru-codes
 ```js
 const {isntSNILS, isSNILS, randomINN12, /*...*/} = require ('ru-codes')
 
-const testINN12 = randomINN12 ({pre: ['50', '77']}) // ИНН физлица, Москва или область
-
 // проверка через if
 for (const record of records) {
   if (isntSNILS (record.snils)) continue
@@ -28,6 +26,9 @@ catch (err) {
     // см. Формат результата проверки
   }
 }
+
+// генерация случайного корректного кода, для тестов
+const testINN12 = randomINN12 ({pre: ['50', '77']}) // ИНН физлица, Москва или область
 ```
 
 # API
