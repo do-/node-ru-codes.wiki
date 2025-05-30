@@ -5,6 +5,15 @@
 npm install ru-codes
 ```
 # Использование
+## Проверка значения с использованием `if` (быстрая)
+```js
+const {isntCadNum} = require ('ru-codes')
+
+for (const record of records) {
+  if (isntCadNum (record.cadastr_number)) continue
+  // ... обработка record с корректным snils
+}
+```
 
 ```js
 const {
