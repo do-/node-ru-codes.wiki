@@ -29,8 +29,11 @@ catch (err) {
 ```
 ## Генерация случайного корректного кода
 ```js
-const {randomINN12} = require ('ru-codes')
-const testINN12 = randomINN12 ({pre: ['50', '77']}) // ИНН физлица, Москва или область
+const {randomBankCard} = require ('ru-codes')
+const testINN12 = randomBankCard ({
+// pre: ['2200', '2201', '2202', '2203', '2204'], // МИР
+// format: true,                                  // с пробелами
+}) 
 ```
 
 # API
