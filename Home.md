@@ -72,7 +72,7 @@ API в целом — функционально-ориентированный,
 
 Все коды и префиксы должны быть представлены только строками. Попытка проверить, например, ИНН, заданный в виде значения типа [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) или [BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt) — приведёт к ошибке даже для значения с корректной контрольной суммой.
 
-# Формат результата
+# Формат результата проверки
 
 Все функции `isXXX` и `isntXXX` для успешно проверенных строк возвращают `undefined`. Для строк же, не прошедших проверку:
 * `isntXXX` возвращают массив вида `[message, {code, asis, tobe, pos}]`
