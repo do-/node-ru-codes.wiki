@@ -17,17 +17,32 @@ for (const record of records) {
 
 ```js
 const {
-  isntCadNum,  // isnt — проверка для if (быстрая)
   isSNILS,     // is   — проверка для try
   randomINN12, // генератор случайных значений
   // ,...         см. полный список ниже
 } = require ('ru-codes')
 
-// проверка через if
-for (const record of records) {
-  if (isntCadNum (record.cadastr_number)) continue
-  // ... обработка record с корректным snils
+// проверка через try
+try {
+  isSNILS (s)
 }
+catch (err) {
+  switch (err.code) {
+    // см. Формат результата проверки
+  }
+}
+
+// генерация случайного корректного кода, для тестов
+const testINN12 = randomINN12 ({pre: ['50', '77']}) // ИНН физлица, Москва или область
+```
+
+
+```js
+const {
+  isSNILS,     // is   — проверка для try
+  randomINN12, // генератор случайных значений
+  // ,...         см. полный список ниже
+} = require ('ru-codes')
 
 // проверка через try
 try {
