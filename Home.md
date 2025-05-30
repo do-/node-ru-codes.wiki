@@ -7,11 +7,16 @@ npm install ru-codes
 # Использование
 
 ```js
-const {isntSNILS, isSNILS, randomINN12, /*...*/} = require ('ru-codes')
+const {
+  isntCadNum,  // isnt — проверка для if
+  isSNILS,     // is   — проверка для try
+  randomINN12, // генератор случайных значений
+               // ...см. полный список ниже
+} = require ('ru-codes')
 
 // проверка через if
 for (const record of records) {
-  if (isntSNILS (record.snils)) continue
+  if (isntCadNum (record.cadastr_number)) continue
   // ... обработка record с корректным snils
 }
 
