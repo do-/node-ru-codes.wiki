@@ -65,11 +65,14 @@ API в целом — функционально-ориентированный,
 
 Все коды и префиксы должны быть представлены только строками. Попытка проверить, например, ИНН, заданный в виде значения типа [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) или [BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt) — приведёт к ошибке даже для значения с корректной контрольной суммой.
 
-# Формат результата проверки
+# Функции-валидаторы
+На каждый код `XXX` API содержит пару функций проверки `isXXX` и `isntXXX`. 
 
-Все функции `isXXX` и `isntXXX` для успешно проверенных строк возвращают `undefined`. Для строк же, не прошедших проверку:
-* `isntXXX` возвращают массив вида `[message, {code, asis, tobe, pos}]`
-* `isXXX` выбрасывают ошибки с соответствующими `message` и дополнительными полями `code`, `asis`, `tobe` и `pos`.
+Для успешно проверенных значений все они возвращают `undefined`. Отличие заключается в том, как представляются ошибки валидации:
+* `isntXXX` [возвращают](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return) массив вида `[message, {code, asis, tobe, pos}]` — то есть [правдивое](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) значение в отличие от [неправедного](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) `undefined`, что позволяет подставлять результат прямо в `if`, `while` и т. п., если детали ошибки не представляют интереса;
+* `isXXX` же [выбрасывают](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/throw) [ошибки](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error) с соответствующими `message` и дополнительными полями `code`, `asis`, `tobe` и `pos`.
+
+## Формат результата проверки
 
 | Поле | Описание | Примечание
 | - |- |- |
