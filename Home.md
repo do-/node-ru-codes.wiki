@@ -11,7 +11,7 @@ const {isntCadNum} = require ('ru-codes')
 
 for (const record of records) {
   if (isntCadNum (record.cadastr_number)) continue
-  // ... обработка record с корректным snils
+  // ... обработка record с корректным cadastr_number
 }
 ```
 ## Проверка значения с использованием `try`
